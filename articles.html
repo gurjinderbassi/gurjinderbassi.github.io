@@ -1,0 +1,20 @@
+---
+layout: page
+title: Articles
+permalink: /articles/
+---
+<p class="muted">Notes on time series forecasting, supply chain ML, and foundation models. Also on <a href="{{ site.social.medium }}">Medium</a>.</p>
+
+{% if site.posts.size > 0 %}
+  {% assign by_year = site.posts | group_by_exp: "p", "p.date | date: '%Y'" %}
+  {% for year in by_year %}
+    <h2 class="year">{{ year.name }}</h2>
+    <ul class="post-list">
+      {% for post in year.items %}
+        {% include post-item.html post=post %}
+      {% endfor %}
+    </ul>
+  {% endfor %}
+{% else %}
+  <p>No articles yet. Check back soon.</p>
+{% endif %}

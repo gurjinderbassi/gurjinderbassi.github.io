@@ -1,0 +1,13 @@
+<header class="site-header">
+  <a class="site-title" href="{{ '/' | relative_url }}">{{ site.title }}</a>
+  <nav>
+    {% for item in site.nav %}
+      {% assign active = false %}
+      {% if item.url == '/' and page.url == '/' %}{% assign active = true %}
+      {% elsif item.url != '/' and page.url contains item.url %}{% assign active = true %}
+      {% elsif item.url == '/articles/' and page.layout == 'post' %}{% assign active = true %}
+      {% endif %}
+      <a href="{{ item.url | relative_url }}"{% if active %} class="active"{% endif %}>{{ item.title }}</a>
+    {% endfor %}
+  </nav>
+</header>

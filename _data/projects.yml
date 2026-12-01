@@ -1,0 +1,9 @@
+# Add projects here; they'll appear on /projects/ automatically.
+# Remove the leading "# " from the example below to use it.
+#
+# - title: Chronos vs. classical baselines on retail demand
+#   description: Benchmarking a zero-shot time series foundation model against ETS and LightGBM on M5.
+#   tags: [forecasting, foundation-models]
+#   github: https://github.com/gurjinderbassi/repo-name
+#   article: /articles/some-post/       # optional: link to a write-up
+#   demo: https://...                    # optional

@@ -1,0 +1,51 @@
+# ---------------------------------------------------------------
+# Site settings: edit these, then push. (Restart `jekyll serve`
+# if running locally, since this file isn't hot-reloaded.)
+# ---------------------------------------------------------------
+title: Gurjinder Kaur
+tagline: Senior Data Scientist · Forecasting & Supply Chain ML
+description: >-
+  Senior Data Scientist at CVS Health building machine learning and forecasting
+  systems for supply chain and inventory replenishment. Writing about time series
+  forecasting and time series foundation models.
+author: Gurjinder Kaur
+url: "https://gurjinderbassi.github.io"
+baseurl: ""
+lang: en
+
+social:
+  linkedin: https://www.linkedin.com/in/kaur-gurjinder/
+  medium: https://medium.com/@gurjinderkaur95
+  github: https://github.com/gurjinderbassi
+
+# Navigation (order matters)
+nav:
+  - title: About
+    url: /
+  - title: Articles
+    url: /articles/
+  - title: Projects
+    url: /projects/
+
+# Build
+markdown: kramdown
+highlighter: rouge
+kramdown:
+  input: GFM
+  math_engine: mathjax
+permalink: /articles/:title/
+timezone: America/New_York
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+feed:
+  path: feed.xml
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor

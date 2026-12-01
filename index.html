@@ -1,0 +1,50 @@
+---
+layout: default
+---
+<section class="intro">
+  <img class="headshot" src="{{ '/assets/images/headshot.jpg' | relative_url }}" alt="Portrait of {{ site.author }}" width="160" height="160">
+  <div>
+    <h1>{{ site.author }}</h1>
+    <p class="tagline">{{ site.tagline }}</p>
+  </div>
+</section>
+
+<section class="bio">
+  <p>
+    I'm a Senior Data Scientist at <strong>CVS Health</strong>, where I use machine learning and
+    forecasting to modernize how one of the largest retailers in the U.S. plans its supply chain and
+    replenishes inventory. The goal is to get the right product to the right store at the right time,
+    with less waste and fewer stockouts.
+  </p>
+  <p>
+    My work spans demand forecasting, inventory optimization, and taking models from notebook to
+    production at retail scale. Lately I've been digging into <strong>time series foundation
+    models</strong> like Chronos, TimesFM and Moirai, and what it takes to make them work on real-world,
+    messy retail demand.
+  </p>
+  <p>This site is where I write about what I'm learning and share side projects.</p>
+</section>
+
+<section>
+  <h2>Focus areas</h2>
+  <ul class="focus">
+    <li>Time series forecasting</li>
+    <li>Supply chain &amp; inventory optimization</li>
+    <li>Time series foundation models</li>
+    <li>Production machine learning</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Recent articles</h2>
+  {% if site.posts.size > 0 %}
+    <ul class="post-list">
+      {% for post in site.posts limit: 3 %}
+        {% include post-item.html post=post %}
+      {% endfor %}
+    </ul>
+    <p><a href="{{ '/articles/' | relative_url }}">All articles →</a></p>
+  {% else %}
+    <p class="muted">Coming soon.</p>
+  {% endif %}
+</section>

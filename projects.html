@@ -1,0 +1,23 @@
+---
+layout: page
+title: Projects
+permalink: /projects/
+---
+{% if site.data.projects and site.data.projects.size > 0 %}
+  <ul class="projects">
+    {% for p in site.data.projects %}
+      <li class="project">
+        <h2>{{ p.title }}</h2>
+        <p>{{ p.description }}</p>
+        {% if p.tags %}<ul class="tags">{% for t in p.tags %}<li>{{ t }}</li>{% endfor %}</ul>{% endif %}
+        <p class="links">
+          {% if p.github %}<a href="{{ p.github }}">Code</a>{% endif %}
+          {% if p.article %}<a href="{{ p.article | relative_url }}">Write-up</a>{% endif %}
+          {% if p.demo %}<a href="{{ p.demo }}">Demo</a>{% endif %}
+        </p>
+      </li>
+    {% endfor %}
+  </ul>
+{% else %}
+  <p class="muted">Projects are on the way. In the meantime, see my <a href="{{ '/articles/' | relative_url }}">articles</a>.</p>
+{% endif %}
