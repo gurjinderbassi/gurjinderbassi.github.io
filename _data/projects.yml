@@ -7,3 +7,8 @@
 #   github: https://github.com/gurjinderbassi/repo-name
 #   article: /articles/some-post/       # optional: link to a write-up
 #   demo: https://...                    # optional
+- title: Agent Anatomy
+  description: An interactive replay of a real Claude Code session, showing step by step what the model decides and what the software around it does.
+  tags: [ai-agents, claude-code, python]
+  github: https://github.com/gurjinderbassi/agent-anatomy
+  demo: https://gurjinderbassi.github.io/agent-anatomy/assets/agent-anatomy.html
