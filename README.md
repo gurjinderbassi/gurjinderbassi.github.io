@@ -20,6 +20,12 @@ Personal site built with [Jekyll](https://jekyllrb.com/) and hosted on GitHub Pa
 2. Put images in `assets/images/` and reference them as `![alt text](/assets/images/file.png)`.
 3. Commit and push. The site rebuilds in about a minute.
 
+## List an article published elsewhere (e.g. Towards Data Science)
+
+Add an entry to `_data/articles.yml` with `title`, `url`, `date` and an optional
+`description` (there's an example in the file). It appears on the home page and on
+/articles/ alongside your own posts, sorted by date, and links to the original.
+
 ## Add a project
 
 Add an entry to `_data/projects.yml` (an example is in the file).

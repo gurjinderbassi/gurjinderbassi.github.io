@@ -1,5 +1,10 @@
+{% assign _pi = include.post %}
+{% if _pi.url contains "://" %}{% assign _pi_ext = true %}{% else %}{% assign _pi_ext = false %}{% endif %}
 <li>
-  <a class="post-link" href="{{ include.post.url | relative_url }}">{{ include.post.title }}</a>
-  <time datetime="{{ include.post.date | date_to_xmlschema }}">{{ include.post.date | date: '%b %-d, %Y' }}</time>
-  {% if include.post.description %}<p>{{ include.post.description }}</p>{% endif %}
+  <a class="post-link" href="{% if _pi_ext %}{{ _pi.url }}{% else %}{{ _pi.url | relative_url }}{% endif %}">{{ _pi.title }}</a>
+  <span class="post-meta">
+    <time datetime="{{ _pi.date | date_to_xmlschema }}">{{ _pi.date | date: '%b %-d, %Y' }}</time>
+    {%- if _pi_ext %} · {{ _pi.publication | default: "Towards Data Science" }} ↗{% endif %}
+  </span>
+  {% if _pi.description %}<p>{{ _pi.description }}</p>{% endif %}
 </li>

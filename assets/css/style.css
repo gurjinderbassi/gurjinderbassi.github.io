@@ -82,7 +82,7 @@ hr { border: 0; border-top: 1px solid var(--border); margin: 2.5rem 0; }
 .post-list li { padding: .9rem 0; border-bottom: 1px solid var(--border); }
 .post-list li:last-child { border-bottom: 0; }
 .post-link { font-weight: 600; font-size: 1.05rem; color: var(--text); }
-.post-list time { display: block; color: var(--muted); font-size: .85rem; }
+.post-list .post-meta { display: block; color: var(--muted); font-size: .85rem; }
 .post-list p { margin: .35rem 0 0; color: var(--muted); font-size: .95rem; }
 .year { color: var(--muted); font-size: 1rem; margin-top: 2rem; }
 

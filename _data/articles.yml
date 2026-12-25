@@ -1,0 +1,44 @@
+# Articles published elsewhere (e.g. Towards Data Science). They're listed on
+# the home page and /articles/ next to the posts in _posts/, newest first, and
+# link out to the original. Add one entry per article; order doesn't matter.
+#
+# - title: "Your Article Title"
+#   url: https://towardsdatascience.com/your-article-slug/
+#   date: 2025-03-14
+#   description: "One-line summary shown under the title."
+#   publication: Towards Data Science   # optional, this is the default
+
+- title: "Boosting Algorithms in Machine Learning, Part II: Gradient Boosting"
+  url: https://medium.com/data-science/boosting-algorithms-in-machine-learning-part-ii-gradient-boosting-c155ae505fe9
+  date: 2024-11-12
+  description: "Uncovering a simple yet powerful, award-winning machine learning algorithm"
+
+- title: "Boosting Algorithms in Machine Learning, Part I: AdaBoost"
+  url: https://medium.com/data-science/boosting-algorithms-in-machine-learning-part-i-adaboost-b9d86041a521
+  date: 2024-01-05
+  description: "Understanding the logic behind AdaBoost and implementing it using Python"
+
+- title: "Does Bagging Help to Prevent Overfitting in Decision Trees?"
+  url: https://medium.com/data-science/does-bagging-help-to-prevent-overfitting-in-decision-trees-42262943a81e
+  date: 2023-12-13
+  description: "Understand why decision trees are highly prone to overfitting and its potential remedies"
+
+- title: "How Exactly Does a Decision Tree Solve a Regression Problem?"
+  url: https://medium.com/data-science/how-exactly-does-a-decision-tree-solve-a-regression-problem-fbb908cf548b
+  date: 2023-11-24
+  description: "Build your own decision tree regressor (from scratch in Python) and uncover what’s under the hood"
+
+- title: "How does a decision tree know the next best question to ask from the data?"
+  url: https://medium.com/data-science/how-does-a-decision-tree-know-the-next-best-question-to-ask-from-the-data-0d44c9433b06
+  date: 2023-11-17
+  description: "Build your own decision tree (from scratch in Python) and understand how it uses entropy to split"
+
+- title: "Entropy and Gini Index"
+  url: https://medium.com/data-science/entropy-and-gini-index-c04b7452efbe
+  date: 2023-11-04
+  description: "Understanding how these measures help us quantify uncertainty in a dataset"
+
+- title: "Evaluation Metrics for Classification: Beyond Accuracy"
+  url: https://medium.com/data-science/evaluation-metrics-for-classification-beyond-accuracy-1e20d8c76ba0
+  date: 2022-02-03
+  description: "Unfolding Confusion Matrix, Precision, Recall, F1 Score, and ROC Curve"

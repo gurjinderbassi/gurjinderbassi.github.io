@@ -1,0 +1,43 @@
+{% comment %}
+  Lists posts from _posts/ and external articles from _data/articles.yml
+  together, newest first.
+  Params: limit (optional), by_year (optional: true adds year headings),
+          empty (optional: text shown when there are no articles).
+  Variables are prefixed with _al_ because includes share the page's scope.
+{% endcomment %}
+{% assign _al_keys = "" | split: "" %}
+{% for p in site.posts %}
+  {% assign _al_k = p.date | date: "%Y-%m-%d" | append: "|post|" | append: forloop.index0 %}
+  {% assign _al_keys = _al_keys | push: _al_k %}
+{% endfor %}
+{% for a in site.data.articles %}
+  {% assign _al_k = a.date | date: "%Y-%m-%d" | append: "|ext|" | append: forloop.index0 %}
+  {% assign _al_keys = _al_keys | push: _al_k %}
+{% endfor %}
+{% assign _al_keys = _al_keys | sort | reverse %}
+{% assign _al_year = nil %}
+{% if _al_keys.size == 0 %}
+  <p class="muted">{{ include.empty | default: "No articles yet. Check back soon." }}</p>
+{% else %}
+  {% unless include.by_year %}<ul class="post-list">{% endunless %}
+  {% for k in _al_keys limit: include.limit %}
+    {% assign _al_parts = k | split: "|" %}
+    {% assign _al_i = _al_parts[2] | plus: 0 %}
+    {% if include.by_year %}
+      {% assign _al_y = _al_parts[0] | slice: 0, 4 %}
+      {% if _al_y != _al_year %}
+        {% if _al_year %}</ul>{% endif %}
+        <h2 class="year">{{ _al_y }}</h2>
+        <ul class="post-list">
+        {% assign _al_year = _al_y %}
+      {% endif %}
+    {% endif %}
+    {% if _al_parts[1] == "post" %}
+      {% assign _al_item = site.posts[_al_i] %}
+    {% else %}
+      {% assign _al_item = site.data.articles[_al_i] %}
+    {% endif %}
+    {% include post-item.html post=_al_item %}
+  {% endfor %}
+  </ul>
+{% endif %}

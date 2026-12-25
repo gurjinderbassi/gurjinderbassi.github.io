@@ -37,14 +37,7 @@ layout: default
 
 <section>
   <h2>Recent articles</h2>
-  {% if site.posts.size > 0 %}
-    <ul class="post-list">
-      {% for post in site.posts limit: 3 %}
-        {% include post-item.html post=post %}
-      {% endfor %}
-    </ul>
-    <p><a href="{{ '/articles/' | relative_url }}">All articles →</a></p>
-  {% else %}
-    <p class="muted">Coming soon.</p>
-  {% endif %}
+  {% assign _total = site.posts.size | plus: site.data.articles.size %}
+  {% include article-list.html limit=3 empty="Coming soon." %}
+  {% if _total > 0 %}<p><a href="{{ '/articles/' | relative_url }}">All articles →</a></p>{% endif %}
 </section>
